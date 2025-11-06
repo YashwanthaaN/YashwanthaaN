@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi👋, I am Yashwanthaa N 
+ an Engineering Student Persuing Data analysis course at coding ninjas
 <!--
 **YashwanthaaN/YashwanthaaN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
